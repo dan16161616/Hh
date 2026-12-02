@@ -1,0 +1,4 @@
+{
+  "name": "Hh",
+  "install": "test -f README.md\necho \"Hh environment bootstrap OK: $(pwd)\"\ngit rev-parse --short HEAD"
+}
